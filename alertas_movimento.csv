@@ -3232,3 +3232,6 @@ timestamp,evento,resultado,tipo,detalhes
 2026-12-01T22:01:15.464040+00:00,Real Madrid vs CA Osasuna,CA Osasuna,STEAM,Pinnacle: 16.9 -> 13.37 (queda 20.9%) | Betclic (FR): 13.25 -> 11.0 (queda 17.0%) | Tipico: 17.0 -> 14.0 (queda 17.6%) | William Hill: 17.0 -> 19.0 (subida 11.8%) | Winamax (DE): 13.5 -> 11.5 (queda 14.8%) | Winamax (FR): 11.0 -> 9.0 (queda 18.2%) | Betfair: 20.0 -> 17.0 (queda 15.0%)
 2026-12-01T22:01:15.922453+00:00,Real Madrid vs CA Osasuna,Draw,STEAM,Pinnacle: 11.01 -> 8.79 (queda 20.2%) | Tipico: 11.0 -> 9.5 (queda 13.6%) | 1xBet: 10.2 -> 8.7 (queda 14.7%) | Winamax (DE): 9.0 -> 8.0 (queda 11.1%) | Marathon Bet: 9.1 -> 7.9 (queda 13.2%) | Betfair: 10.5 -> 9.2 (queda 12.4%)
 2026-12-01T22:01:16.545633+00:00,Liverpool vs Sunderland,Sunderland,DRIFT,Betclic (FR): 10.25 -> 9.0 (queda 12.2%)
+2026-12-02T06:01:00.833454+00:00,Nacional vs Benfica,Nacional,STEAM,888sport: 13.0 -> 15.0 (subida 15.4%) | William Hill: 13.0 -> 15.0 (subida 15.4%)
+2026-12-02T06:01:01.542810+00:00,Barcelona vs Celta Vigo,Celta Vigo,STEAM,Tipico: 15.0 -> 17.0 (subida 13.3%) | William Hill: 19.0 -> 17.0 (queda 10.5%) | 1xBet: 24.0 -> 21.0 (queda 12.5%) | Marathon Bet: 21.0 -> 18.5 (queda 11.9%)
+2026-12-02T06:01:01.967990+00:00,Real Madrid vs CA Osasuna,CA Osasuna,DRIFT,Tipico: 14.0 -> 16.0 (subida 14.3%)
