@@ -3306,3 +3306,7 @@ timestamp,evento,resultado,tipo,detalhes
 2026-12-04T22:01:00.421088+00:00,Málaga vs Barcelona,Draw,DRIFT,Betclic (FR): 6.9 -> 7.75 (subida 12.3%)
 2026-12-04T22:01:00.473718+00:00,Fulham vs Brentford,Brentford,DRIFT,Betfair: 2.38 -> 2.68 (subida 12.6%)
 2026-12-04T22:01:00.473768+00:00,Fulham vs Brentford,Fulham,DRIFT,Betfair: 2.38 -> 2.62 (subida 10.1%)
+2026-12-05T06:00:56.411161+00:00,Nacional vs Benfica,Nacional,DRIFT,Betclic (FR): 14.25 -> 15.75 (subida 10.5%)
+2026-12-05T06:00:56.411639+00:00,Braga vs Arouca,Arouca,STEAM,Winamax (FR): 4.6 -> 5.1 (subida 10.9%) | Winamax (DE): 4.9 -> 5.5 (subida 12.2%) | Tipico: 5.7 -> 6.5 (subida 14.0%) | BetOnline.ag: 5.7 -> 6.6 (subida 15.8%) | Betfair: 6.0 -> 7.2 (subida 20.0%) | Marathon Bet: 5.4 -> 6.1 (subida 13.0%) | 888sport: 5.0 -> 5.75 (subida 15.0%) | Pinnacle: 5.75 -> 6.61 (subida 15.0%) | Matchbook: 6.2 -> 7.2 (subida 16.1%)
+2026-12-05T06:00:57.045232+00:00,Barcelona vs Celta Vigo,Draw,STEAM,Pinnacle: 9.59 -> 8.37 (queda 12.7%) | Unibet (FR): 8.0 -> 6.7 (queda 16.2%)
+2026-12-05T06:00:57.482849+00:00,Barcelona vs Celta Vigo,Celta Vigo,STEAM,Unibet (SE): 16.0 -> 14.0 (queda 12.5%) | Matchbook: 15.0 -> 17.0 (subida 13.3%) | Coolbet: 16.0 -> 13.5 (queda 15.6%) | Betfair: 15.0 -> 17.0 (subida 13.3%)
