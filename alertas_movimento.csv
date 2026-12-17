@@ -3624,3 +3624,6 @@ timestamp,evento,resultado,tipo,detalhes
 2026-12-16T22:01:08.109984+00:00,Málaga vs Elche CF,Elche CF,DRIFT,Tipico: 2.5 -> 2.75 (subida 10.0%)
 2026-12-17T06:01:09.008846+00:00,Deportivo La Coruña vs Real Madrid,Deportivo La Coruña,DRIFT,1xBet: 10.2 -> 11.6 (subida 13.7%)
 2026-12-17T06:01:09.009401+00:00,Real Madrid vs Getafe,Getafe,STEAM,Winamax (FR): 11.5 -> 13.0 (subida 13.0%) | Winamax (DE): 13.0 -> 15.0 (subida 15.4%) | Unibet (FR): 15.0 -> 17.0 (subida 13.3%) | Betclic (FR): 13.5 -> 15.5 (subida 14.8%)
+2026-12-17T14:01:01.295929+00:00,Deportivo La Coruña vs Real Madrid,Draw,DRIFT,Coolbet: 6.0 -> 6.75 (subida 12.5%)
+2026-12-17T14:01:01.296817+00:00,Real Madrid vs Getafe,Draw,DRIFT,1xBet: 14.2 -> 12.2 (queda 14.1%)
+2026-12-17T14:01:01.296861+00:00,Real Madrid vs Getafe,Getafe,DRIFT,William Hill: 26.0 -> 23.0 (queda 11.5%)
